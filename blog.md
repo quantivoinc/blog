@@ -3,7 +3,7 @@ layout: blog
 title: Blog
 nav: true
 footer: true
-description: This is the Awesome Jekyll Theme blog section.
+description: Engineering articles from Quantivo on embedded systems, cameras, firmware and hardware design.
 ---
 
 

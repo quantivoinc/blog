@@ -1,0 +1,50 @@
+/*
+  Quantivo brand layer, loaded after the compiled theme (dist-style.css).
+  Navy #0A1628, blue #1763E6 on light backgrounds, cyan #4DD9E6 on dark ones.
+*/
+:root {
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mulish: var(--font-sans);
+  --color-neutral-50: #ffffff;
+  --color-neutral-900: #0a1628;
+  --color-neutral-950: #0a1628;
+  --color-sky-400: #1763e6;
+}
+
+.dark {
+  --color-sky-400: #4dd9e6;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+.prose {
+  --tw-prose-headings: #0a1628;
+  --tw-prose-bold: #0a1628;
+  --tw-prose-links: #1763e6;
+  --tw-prose-quote-borders: #1763e6;
+}
+
+.dark .prose {
+  --tw-prose-headings: #ffffff;
+  --tw-prose-bold: #ffffff;
+  --tw-prose-links: #4dd9e6;
+  --tw-prose-quote-borders: #4dd9e6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sky-400);
+  outline-offset: 2px;
+}
+
+/* The wordmark is wide: keep it small enough to share one row with the menu on phones */
+.site-logo {
+  height: 20px;
+}
+
+@media (min-width: 768px) {
+  .site-logo {
+    height: 28px;
+  }
+}

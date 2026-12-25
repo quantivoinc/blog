@@ -2,7 +2,7 @@
 layout: projects
 title: Projects
 nav: true
-description: These are example projects in the awesome jekyll theme
+description: Projects by Quantivo in embedded systems, firmware and hardware design.
 ---
 
 

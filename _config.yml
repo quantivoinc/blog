@@ -1,6 +1,9 @@
-title: Ologn Tech
-logo: /assets/images/logo.png
+title: Quantivo
+logo: /assets/images/logo.svg
+logo_dark: /assets/images/logo-dark.svg
+url: https://quantivoinc.com
 baseurl: /blog
+main_site: https://quantivoinc.com/
 
 ##
 # Collections configuration
@@ -18,8 +21,9 @@ collections:
 ##
 contact_channels_section: true
 contact_channels:
-  email: "huy.duong@ologn.tech"
-  github: "https://github.com/ologn-tech"
+  email: "huy@quantivoinc.com"
+  github: "https://github.com/quantivoinc"
+  facebook: "https://www.facebook.com/Quantivoinc"
   # telegram: "https://t.me/"
   # stackoverflow: "https://stackoverflow.com"
   # discord: "https://discord.com/"

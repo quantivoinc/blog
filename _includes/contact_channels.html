@@ -73,6 +73,19 @@
     />
   </a>
   {% endif %}
+  {% if contact_channels.facebook %}
+  <a
+    class="transition hover:scale-110 duration-300"
+    href="{{ contact_channels.facebook }}"
+    target="_blank"
+  >
+    <img
+      class="h-6 w-6 dark:invert"
+      src="{{'/assets/images/contact_channels/facebook.svg' | relative_url }}"
+      alt="Facebook Icon"
+    />
+  </a>
+  {% endif %}
   {% if contact_channels.linkedin %}
   <a
     class="transition hover:scale-110 duration-300"

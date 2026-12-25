@@ -2,12 +2,12 @@
 layout: home
 title: Home
 description: >-
-  Technical insights from O(log n) — your partner in embedded software development,
+  Technical insights from Quantivo — your partner in embedded software development,
   firmware engineering, and hardware design. Sharing knowledge from real-world
   embedded systems projects.
 image: /assets/images/main.jpg
 main_content: >
-  # O(log n) Engineering Blog
+  # Quantivo Engineering Blog
 
 
   Deep dives into **embedded systems**, **firmware development**, and the
